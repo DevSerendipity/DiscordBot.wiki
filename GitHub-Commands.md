@@ -1,5 +1,5 @@
-*  mkdir [name] creating a directory
-* nano 1.txt creating a text file
+* mkdir [name] creating a directory
+* echo "Put any content here" >> Newfile.txt
 * clear clears the history of commands
 * git init intializing an empty git repository
 * git status to check the status of the directory to see what is happening with files
